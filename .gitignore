@@ -37,6 +37,9 @@ Thumbs.db
 coverage/
 *.lcov
 
+# Local experiment files
+/.work/
+
 # Go build output
 /backend/server
 /backend/tektool
